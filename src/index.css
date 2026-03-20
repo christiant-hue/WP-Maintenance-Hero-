@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wp-bg: #f0f0f1;
+  --color-wp-dark: #1d2327;
+  --color-wp-blue: #2271b1;
+  --color-wp-green: #46b450;
+  --color-wp-red: #d63638;
+  --color-wp-yellow: #ffb900;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-wp-bg text-wp-dark font-sans overflow-hidden;
+  }
+}
+
+/* Custom animations */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+.animate-shake {
+  animation: shake 0.2s ease-in-out 0s 2;
+}
